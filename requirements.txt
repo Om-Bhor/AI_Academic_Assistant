@@ -1,0 +1,69 @@
+# ==========================================
+# Security (Install first)
+# ==========================================
+cryptography==45.0.5
+
+# ==========================================
+# Core AI
+# ==========================================
+google-genai==2.10.0
+python-dotenv==1.2.2
+
+# ==========================================
+# Vector Database
+# ==========================================
+chromadb==1.5.9
+
+# ==========================================
+# Document Processing
+# ==========================================
+pdfplumber==0.11.10
+pdfminer.six==20260107
+pypdfium2==5.11.0
+Pillow==12.2.0
+
+python-docx==1.2.0
+python-pptx==1.0.2
+
+# ==========================================
+# Google Drive Integration
+# ==========================================
+google-api-python-client==2.179.0
+google-auth==2.55.1
+google-auth-oauthlib==1.2.2
+google-auth-httplib2==0.2.0
+
+# ==========================================
+# Data Processing
+# ==========================================
+#numpy==2.4.6
+pandas==3.0.3
+
+# ==========================================
+# Web App
+# ==========================================
+streamlit==1.58.0
+
+# ==========================================
+# Notebook
+# ==========================================
+ipykernel==6.30.1
+ipython==9.15.0
+
+# ==========================================
+# Utilities
+# ==========================================
+requests==2.34.2
+tqdm==4.68.3
+
+numpy==1.26.4
+transformers==4.48.3
+sentence-transformers==3.4.1
+chromadb
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-huggingface
+langchain-groq
+youtube-transcript-api

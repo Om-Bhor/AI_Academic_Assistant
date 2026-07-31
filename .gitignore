@@ -1,0 +1,42 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ChromaDB
+chroma_db/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# ==========================
+# Secrets (DO NOT COMMIT)
+# ==========================
+.credential/
+.metadata/
+credentials.json
+token.pickle
+*.pickle
+
+# Optional cache
+.cache/
